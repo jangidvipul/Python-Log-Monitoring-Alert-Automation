@@ -12,10 +12,10 @@ The main goal of this project is to reduce manual log inspection, improve visibi
 
 
 log-monitoring-project/
-├── log_monitor.py        # Main Python automation script
-├── app.log               # Sample application log file (input)
-├── log_report.txt        # Auto-generated log analysis report (output)
-└── README.md             # Project documentation
+- log_monitor.py         
+- app.log               
+- log_report.txt        
+- README.md             
 
 ---
 
