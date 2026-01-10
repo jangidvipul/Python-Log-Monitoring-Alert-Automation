@@ -1,0 +1,9 @@
+Log Monitoring Report
+Generated at: 2026-01-10 23:11:39
+Source file: app.log
+
+ERROR: 2
+WARNING: 2
+INFO: 4
+
+ALERT: High number of ERROR logs detected!

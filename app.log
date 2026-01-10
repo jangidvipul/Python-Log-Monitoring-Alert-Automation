@@ -1,0 +1,9 @@
+
+2024-01-10 10:01:12 INFO Application started
+2024-01-10 10:01:15 INFO Database connected
+2024-01-10 10:02:01 WARNING some API response time is slow
+2024-01-10 10:02:01 WARNING some other API response time is slow
+2024-01-10 10:02:45 ERROR Failed to connect to payment service
+2024-01-10 10:03:10 INFO Retrying connection
+2024-01-10 10:03:40 ERROR Payment service timeout
+2024-01-10 10:04:00 INFO Application running
